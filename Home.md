@@ -8,7 +8,7 @@ on peut afficher une image mais ce ne fonctionne pas
 ![flux 3d dans le reacteur](/home/A29743/David/publications/These/illustrations_chap4/graphe3d.jpg)
 
 
-J'essaie de copier du latex directement mais ca ne marche pas
+## J'essaie de copier du latex directement mais ca ne marche pas
 
 L'\'{e}quation de diffusion dans le cadre d\'{e}fini ci-dessus est la
 suivante :
