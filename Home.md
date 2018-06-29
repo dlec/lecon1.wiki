@@ -4,8 +4,10 @@
 On peut éditer son texte directement ici
 on peut insérer un lien [ceci est un lien vers mon github](https://github.com/dlec)
 
-on peut afficher une image ![flux 3d dans le reacteur](/home/A29743/David/publications/These/illustrations_chap4/graphe3d.jpg)
-/home/A29743/David/publications/These/illustrations_chap4
+on peut afficher une image mais ce ne fonctionne pas
+![flux 3d dans le reacteur](/home/A29743/David/publications/These/illustrations_chap4/graphe3d.jpg)
+
+
 J'essaie de copier du latex directement mais ca ne marche pas
 
 L'\'{e}quation de diffusion dans le cadre d\'{e}fini ci-dessus est la
