@@ -9,6 +9,7 @@ on peut afficher une image mais ce ne fonctionne pas
 ![couverture](https://user-images.githubusercontent.com/40600931/42166993-f2dd78ce-7e0c-11e8-9bb1-367a04c8f930.jpg)
 
 ## J'essaie de copier du latex directement mais ca ne marche pas
+![coeur rsf](https://github.com/dlec/essai/blob/master/coeurmcnp.bmp)
 
 L'\'{e}quation de diffusion dans le cadre d\'{e}fini ci-dessus est la
 suivante :
